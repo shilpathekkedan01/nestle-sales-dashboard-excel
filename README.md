@@ -7,6 +7,9 @@ An interactive Excel dashboard with a 2026 revenue forecast, built from Nestlé 
 - Charts by category, payment method, customer type, store and region
 - Category slicer for filtering
 - 2026 revenue forecast with confidence bounds, compared with 2025 actuals and the 2026 target
+ ## Preview
+![Dashboard](dashboard.png)
+![Forecast](forecast.png)
 
 ## Tools
 Excel: PivotTables, PivotCharts, Slicers, Forecast Sheet
