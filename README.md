@@ -11,9 +11,6 @@ An interactive Excel dashboard with a 2026 revenue forecast, built from Nestlé 
 ## Tools
 Excel: PivotTables, PivotCharts, Slicers, Forecast Sheet
 
-## Preview
-![Dashboard](dashboard.png)
-![Forecast](forecast.png)
 
 ## Files
 The full Excel workbook is included in this repository, with the Sales_Data, Dashboard and Forecasting sheets.
